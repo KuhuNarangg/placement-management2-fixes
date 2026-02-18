@@ -1,0 +1,201 @@
+/* Jobs Page - Dark Theme */
+
+.jobs-page {
+    animation: fadeIn 0.3s ease;
+    color: white;
+}
+
+/* Filter Tabs - Dark Theme */
+.filter-tabs {
+    display: flex;
+    gap: var(--spacing-2);
+    margin-bottom: var(--spacing-5);
+    padding: var(--spacing-1);
+    background: rgba(15, 23, 42, 0.6);
+    border-radius: var(--radius-lg);
+    width: fit-content;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.filter-tab {
+    padding: var(--spacing-2) var(--spacing-4);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.filter-tab:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.filter-tab.active {
+    background: #10b981;
+    color: white;
+}
+
+/* Job Type Badge - Dark Theme */
+.job-type-badge {
+    display: inline-flex;
+    padding: var(--spacing-1) var(--spacing-2);
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: var(--radius-sm);
+    text-transform: capitalize;
+}
+
+.type-internship {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+}
+
+.type-full_time {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+.type-part_time {
+    background: rgba(251, 191, 36, 0.2);
+    color: #fbbf24;
+}
+
+.type-contract {
+    background: rgba(100, 116, 139, 0.2);
+    color: #94a3b8;
+}
+
+/* Status Badge - Dark Theme */
+.status-open {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+.status-closed {
+    background: rgba(100, 116, 139, 0.2);
+    color: #94a3b8;
+}
+
+.status-draft {
+    background: rgba(251, 191, 36, 0.2);
+    color: #fbbf24;
+}
+
+.status-filled {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+}
+
+/* Action Button Variants */
+.action-btn-warning:hover {
+    background: rgba(251, 191, 36, 0.2);
+    color: #fbbf24;
+}
+
+/* Action Dropdown - Dark Theme */
+.action-dropdown-wrapper {
+    position: relative;
+}
+
+.action-dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #1e293b;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: white;
+}
+
+.action-dropdown-trigger:hover {
+    background: rgba(59, 130, 246, 0.2);
+    border-color: rgba(59, 130, 246, 0.3);
+    color: #60a5fa;
+}
+
+.action-dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 4px;
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    min-width: 200px;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.action-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.875rem;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s;
+    text-decoration: none;
+}
+
+.action-dropdown-item:hover {
+    background: rgba(59, 130, 246, 0.2);
+}
+
+.action-dropdown-item svg {
+    flex-shrink: 0;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.action-dropdown-item.success {
+    color: #34d399;
+}
+
+.action-dropdown-item.success svg {
+    color: #34d399;
+}
+
+.action-dropdown-item.danger {
+    color: #f87171;
+}
+
+.action-dropdown-item.danger svg {
+    color: #f87171;
+}
+
+.action-dropdown-item.warning {
+    color: #fbbf24;
+}
+
+.action-dropdown-item.warning svg {
+    color: #fbbf24;
+}
+
+.action-dropdown-item+.action-dropdown-item {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

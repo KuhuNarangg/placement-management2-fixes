@@ -1,0 +1,238 @@
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radius-lg);
+    border: none; /* Removed white border */
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+}
+
+.table th {
+    background: var(--bg-tertiary);
+    padding: var(--spacing-3) var(--spacing-4);
+    text-align: left;
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.table td {
+    padding: var(--spacing-3) var(--spacing-4);
+    border-top: 1px solid var(--border-light);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.table tbody tr:hover td {
+    background: var(--bg-secondary);
+}
+
+.table-row-clickable {
+    cursor: pointer;
+}
+
+/* Loading */
+.table-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-10);
+    color: var(--text-muted);
+    gap: var(--spacing-3);
+}
+
+.table-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid var(--border-light);
+    border-top-color: var(--primary-500);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* Empty state */
+.table-empty {
+    padding: var(--spacing-10);
+    text-align: center;
+    color: var(--text-muted);
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    border: 1px dashed var(--border-default);
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-4);
+    padding: var(--spacing-4);
+}
+
+.pagination-btn {
+    padding: var(--spacing-2) var(--spacing-4);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: var(--bg-tertiary);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination-info {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .table th,
+    .table td {
+        padding: var(--spacing-2) var(--spacing-3);
+        font-size: 0.85rem;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        gap: var(--spacing-2);
+    }
+
+    .pagination-btn {
+        padding: var(--spacing-2) var(--spacing-3);
+        font-size: 0.8rem;
+    }
+}
+
+
+/* Dark Mode / Glassmorphism overrides */
+.table th {
+    background: rgba(15, 23, 42, 0.8);
+    color: white !important; /* Force white for visibility */
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table td {
+    color: #e2e8f0 !important; /* Lighter slate for better readability */
+    background: transparent;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-weight: 500;
+}
+
+.table tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.05);
+    color: white !important;
+}
+
+.table a {
+    color: #60a5fa;
+}
+
+.table a:hover {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+/* Pagination */
+.pagination-btn {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.pagination-info {
+    color: #94a3b8;
+}
+
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .table {
+        font-size: 0.875rem;
+    }
+
+    .table th {
+        padding: var(--spacing-2) var(--spacing-3);
+        font-size: 0.75rem;
+    }
+
+    .table td {
+        padding: var(--spacing-2) var(--spacing-3);
+        font-size: 0.875rem;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        gap: var(--spacing-2);
+        padding: var(--spacing-3);
+    }
+
+    .pagination-btn {
+        padding: var(--spacing-1) var(--spacing-3);
+        font-size: 0.8125rem;
+    }
+
+    .pagination-info {
+        font-size: 0.8125rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .table {
+        font-size: 0.8125rem;
+    }
+
+    .table th {
+        padding: var(--spacing-2);
+        font-size: 0.6875rem;
+    }
+
+    .table td {
+        padding: var(--spacing-2);
+        font-size: 0.8125rem;
+    }
+
+    .pagination-btn {
+        padding: var(--spacing-1) var(--spacing-2);
+        font-size: 0.75rem;
+    }
+
+    .pagination-info {
+        font-size: 0.75rem;
+        width: 100%;
+        text-align: center;
+    }
+}
